@@ -51,24 +51,41 @@ const RECIPES = [
     ]
   },
   {
-    title: "Placeholder",
-    category: "Entree",
+    title: "Maple Roasted Sweet Potatoes with Whipped Feta & Hot Honey",
+    category: "Sides",
     badge: "Veggi",
-    image: "images/example.jpeg",
-    time: "30 Min",
-    portions: "2 Servings",
+    image: "images/SweetPotatoesandYogurt.jpeg",
+    time: "45 Mins",
+    portions: "4-6 Servings",
     ingredients: [
-      "Honey",
-      "Karrots",
-      "Ingredient 3",
-      "Ingredient 4",
-      "Ingredien 5",
-      "Ingredient 6"
+      "2 large sweet potatoes (about 1½ pounds total), scrubbed and cut into 1-inch cubes",
+      "2 tablespoons olive oil",
+      "¾ teaspoon sea salt",
+      "¼ teaspoon black pepper",
+      "½ teaspoon smoked paprika",
+      "¼ teaspoon garlic powder",
+      "2 teaspoons maple syrup, (optional, helps with caramelization)",
+      "FOR THE WHIPPED FETA:",
+      "½ cup soft goat cheese or feta cheese, crumbled",
+      "¼ cup Greek-style yogurt, or dairy-free yogurt",
+      "1 tablespoon olive oil",
+      "1 teaspoon lemon juice",
+      "¼ teaspoon flaky sea salt",
+      "1 garlic clove, minced",
+      "Freshly ground pepper",
+      "1-2 teaspoons water, as needed to thin",
+      "TOPPINGS:",
+      "2 tablespoons hot honey, or honey + pinch of chili flakes",
+      "2 tablespoons toasted sliced almonds or pepitas",
+      "Fresh herbs for garnish (mint, parsley, or chives)",
+      "Flaky salt, to finish"
     ],
     steps: [
-      "Step 1.",
-      "Step 2.",
-      "Step 3."
+      "Step 1. Preheat oven to 425°F and line a large baking sheet with parchment paper.",
+      "Step 2. Toss the sweet potatoes with olive oil, salt, pepper, smoked paprika, garlic powder, and maple syrup (if using). Spread evenly on the baking sheet, leaving space between pieces for crisping.",
+      "Step 3. Roast 30–35 minutes, flipping halfway through, until deep golden and slightly crisp on the edges.",
+      "Step 4. While the sweet potatoes roast, make the whipped feta: Combine feta (or goat cheese), yogurt, olive oil, lemon juice, garlic, sea salt, pepper, and water in a food processor or blender. Blend until smooth and creamy, scraping down sides as needed. Adjust thickness with a splash more water or lemon juice.",
+      "Step 5. Spread the whipped feta across a serving plate. Pile the hot roasted sweet potatoes on top. Drizzle with hot honey, sprinkle with toasted nuts or seeds, herbs, and a pinch of flaky salt. Serve warm. Enjoy",
     ]
   }
 ];
