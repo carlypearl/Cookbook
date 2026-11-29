@@ -90,6 +90,34 @@ const RECIPES = [
   }
 ];
 
+   {
+        title: "Raspberry Yogurt",
+        category: "Breakfast",     // has to be spelled the same as the CATEGORIES below
+        badge: "High Fiber",           // optional, it's the orange badge on the picture
+        image: "images/Raspberry Ypgurt.jpeg",
+        time: "10 Min Prep",
+        portions: "2 Servings",
+        ingredients: 
+           "﻿﻿150g raspberries",
+            "250g Greek yoghurt (2%)",
+            "﻿﻿3 tbsp chia seeds",
+            "﻿﻿honey (optional)",
+            "50g dark chocolate (85-90%)",
+       ],
+        steps: [
+         "Mash the raspberries",
+         "Stir in the Greek yoghurt (add honey here if you like it sweeter)",
+         "Mix in the chia seeds",
+         "Melt the chocolate and pour it over the top",
+         "Refridgerate for at least 2 hours - the chocolate sets into a crunchy shell",
+         "Enjoy it cold",
+    ]
+  }
+];
+
+
+
+
 /* ============================================================
    Below: Nothing to change here, it's all syntax and logic
    ============================================================ */
