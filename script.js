@@ -90,9 +90,9 @@ const RECIPES = [
   },
   {
         title: "Raspberry Yogurt",
-        category: "Breakfast",     // has to be spelled the same as the CATEGORIES below
-        badge: "High Fiber",           // optional, it's the orange badge on the picture
-        image: "images/Raspberry Ypgurt.jpeg",
+        category: "Breakfast",     
+        badge: "High Fiber",        
+        image: "images/Raspberry Yogurt.jpeg",
         time: "10 Min Prep",
         portions: "2 Servings",
         ingredients: [
