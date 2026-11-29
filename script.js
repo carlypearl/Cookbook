@@ -95,12 +95,12 @@ const RECIPES = [
         image: "images/Raspberry Ypgurt.jpeg",
         time: "10 Min Prep",
         portions: "2 Servings",
-        ingredients: 
+        ingredients: [
            "﻿﻿150g raspberries",
             "250g Greek yoghurt (2%)",
             "﻿﻿3 tbsp chia seeds",
             "﻿﻿honey (optional)",
-            "50g dark chocolate (85-90%)",
+            "50g dark chocolate (85-90%)"
        ],
         steps: [
          "Mash the raspberries",
